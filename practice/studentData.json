@@ -23,17 +23,5 @@
     "email": "vikas@gmail.com",
     "course": "DSA"
   },
-  {},
-  {
-    "id": 5,
-    "name": "AD",
-    "email": "AD@gmail.com",
-    "course": "DSA"
-  },
-  {
-    "id": 5,
-    "name": "AD",
-    "email": "AD@gmail.com",
-    "course": "DSA"
-  }
+  {}
 ]

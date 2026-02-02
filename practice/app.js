@@ -17,6 +17,10 @@ function writeStudents(data){
     fs.writeFileSync(FILE,JSON.stringify(data,null,2));
 }
 
+app.get("/students",(req,res)=>{
+    const student = readStudents();
+    res.status(200).json(student);
+})
 
 app.post("/students",(req,res)=>{
     const student = readStudents();
@@ -32,10 +36,7 @@ app.post("/students",(req,res)=>{
     res.status(200).json(newStudent);
 })
 
-app.get("/students",(req,res)=>{
-    const student = readStudents();
-    res.status(200).json(student);
-})
+
 
 app.get("/students/:id",(req,res)=>{
     const student = readStudents();
@@ -66,16 +67,18 @@ app.put("/students/:id",(req,res)=>{
         });
     }
 
-    students[st]={...students[st],...req.body};
+    students[st]={
+        id:id,
+        ...req.body};
     writeStudents(students);
     res.status(200).json(students[st]);
 })
 
 app.delete("/students/:id",(req,res)=>{
     const students = readStudents();
-    const filtered = students.filter(s=>s.id != req.params.id);
+    const del = students.filter(s=>s.id != req.params.id);
 
-    writeStudents(filtered);
+    writeStudents(del);
     res.json({
         message:"Student deleted successfully"
     });
