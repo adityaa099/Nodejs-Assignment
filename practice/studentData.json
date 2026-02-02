@@ -1,0 +1,39 @@
+[
+  {
+    "id": 1,
+    "name": "aditya",
+    "email": "rohit@gmail.com",
+    "course": "mern"
+  },
+  {
+    "id": 2,
+    "name": "ram",
+    "email": "rohit@gmail.com",
+    "course": "mern"
+  },
+  {
+    "id": 3,
+    "name": "rohit",
+    "email": "rohit@gmail.com",
+    "course": "mern"
+  },
+  {
+    "id": 4,
+    "name": "vikas",
+    "email": "vikas@gmail.com",
+    "course": "DSA"
+  },
+  {},
+  {
+    "id": 5,
+    "name": "AD",
+    "email": "AD@gmail.com",
+    "course": "DSA"
+  },
+  {
+    "id": 5,
+    "name": "AD",
+    "email": "AD@gmail.com",
+    "course": "DSA"
+  }
+]
